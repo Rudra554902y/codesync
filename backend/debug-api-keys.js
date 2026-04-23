@@ -1,8 +1,6 @@
 import mongoose from 'mongoose';
 import UserAPIKey from './models/UserAPIKey.js';
 
-const MONGO_URI = 'mongodb+srv://hackerabhay007_db_user:Abh%40y%24oni007@cluster0.qwqlkbg.mongodb.net/collaborative-editor?retryWrites=true&w=majority&appName=Cluster0';
-
 async function debugAPIKeys() {
   try {
     console.log('🔌 Connecting to MongoDB...');
